@@ -1,0 +1,3 @@
+- **Negro**: ![#000000](https://via.placeholder.com/15/000000/000000?text=+) `#000000`
+- **Azul**: ![#4158D0](https://via.placeholder.com/15/FFFFFF/FFFFFF?text=+) `#4158D0` 
+- **Azul**: ![#3700ff](https://via.placeholder.com/15/00FFFF/00FFFF?text=+) `#3700ff`
