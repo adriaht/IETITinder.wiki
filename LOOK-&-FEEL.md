@@ -1,6 +1,5 @@
-<html><head></head><body><h1>📘 Guía de Estilo para la Wiki de GitHub</h1>
-<h2>🎨 <strong>Colores Utilizados</strong></h2>
-<p>Para mantener una identidad visual coherente, utiliza la siguiente paleta de colores:</p>
+# 🎨 Colores Utilizados
+
 
 Color | Código Hex | Vista previa
 -- | -- | --
