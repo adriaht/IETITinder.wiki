@@ -4,7 +4,7 @@
 
 Color | Código Hex | Vista previa
 -- | -- | --
-Negro | #000000 |  
+Negro | #000000 | ![#000000](https://via.placeholder.com/15/000000/000000?text=+) #000000
 Azul | #4158D0 |  
 Amarillo | #FFCC70 |  
 Gris | #666666 |  
