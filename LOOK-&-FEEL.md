@@ -26,6 +26,10 @@ Blau, groc i vermell serà utilitzat en les notificacions. El vermell també ser
 
 # Fonts Utilizades
 
+* Inter: Per a textos - [Inter](https://fonts.google.com/specimen/Inter)  
+* Poppins: Per a tot tipus de titols
+* Montserrat: Per butons, inputs, labels
+
 
 
 
