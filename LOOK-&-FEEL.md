@@ -12,7 +12,7 @@ El rosa forma part de la paleta principal, utilitzant-se àmpliament en zones de
 | Gris       | #666666    | ![Gris](https://dummyimage.com/100x15/666666/666666)       |
 | Rosa       | #cc2faa    | ![Rosa](https://dummyimage.com/100x15/cc2faa/cc2faa)       |
 | Taronja    | #FF6B6B    | ![Naranja](https://dummyimage.com/100x15/FF6B6B/FF6B6B)    |
-| Vermell    | #FF6B6B    | ![Naranja](https://dummyimage.com/100x15/FF6B6B/FF6B6B)    |
+| Vermell    | #FF0000    | ![Vermell](https://dummyimage.com/100x15/FF0000/FF0000)    |
 | Blau       | #4158D0    | ![Azul](https://dummyimage.com/100x15/4158D0/4158D0)       |
 | Groc       | #FFCC70    | ![Amarillo](https://dummyimage.com/100x15/FFCC70/FFCC70)   |
 | Gris clar  | #e0e0e0    | ![Gris claro](https://dummyimage.com/100x15/e0e0e0/e0e0e0) |
