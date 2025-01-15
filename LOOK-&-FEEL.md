@@ -24,11 +24,12 @@ De igual manera, el rosa, de manera gradient, es utilitzat en els botons destaca
 
 Blau, groc i vermell serà utilitzat en les notificacions. El vermell també serà utilitzat per errors.
 
-# Fonts Utilizades
+# Fonts Utilitzades  
 
-* [Inter](https://fonts.google.com/specimen/Inter): Per a textos <p>.  
-- [Poppins](https://fonts.google.com/specimen/Poppins): Per a tot tipus de titols <h1>,<h2>,...
-- [Montserrat](https://fonts.google.com/specimen/Montserrat): Per a altres tipus d'etiquetes <input>,<button>,<label>,...
+* [Inter](https://fonts.google.com/specimen/Inter): Per a textos `<p>`.  
+* [Poppins](https://fonts.google.com/specimen/Poppins): Per a tot tipus de títols `<h1>`, `<h2>`, ...  
+* [Montserrat](https://fonts.google.com/specimen/Montserrat): Per a altres tipus d'etiquetes `<input>`, `<button>`, `<label>`, ...  
+
 
 
 
