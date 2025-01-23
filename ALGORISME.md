@@ -11,7 +11,7 @@ L'algorisme del IETinder filtrarà els següents aspectes:
 - **Distància**: l'usuari pot filtrar les persones en funció de la distància a la que es troben. El rang màxim en la nostra aplicació es de 200km. 
 - **Rang d'edat**: l'usuari pot filtrar les persones en funció de la edat. Els rangs mínims i màxims són de 18 a 60.
 - **Like**: En el cas de donar like a algú, la persona no tornará a sortir. 
-- **Dislike**: Al donar like a algú, no tornarà a sortir passades les 3 hores.
+- **Dislike**: Al donar dislike a algú, no tornarà a sortir passades les 3 hores.
 
 ## ORDENACIÓ
 
